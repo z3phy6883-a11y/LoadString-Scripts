@@ -1,0 +1,1 @@
+ loadstring(game:HttpGet("https://raw.githubusercontent.com/z3phy6883-a11y/Z3ph-scripts/refs/heads/main/Sapphire_Spy_V2.txt?token=GHSAT0AAAAAADQMXQEQNBKVSOSNVQKMYUME2J63QYA"))() 
